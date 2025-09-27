@@ -1,0 +1,92 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Xplosivoctopus Hub</title>
+        <style>
+            body {
+                      font-family: Arial, sans-serif;
+                            margin: 0;
+                                  padding: 0;
+                                        background: #0d0d0d;
+                                              color: #f5f5f5;
+                                                    text-align: center;
+            }
+                header {
+                          background: linear-gradient(90deg, #ff0080, #7928ca);
+                                padding: 20px 0;
+                }
+                    header h1 {
+                              margin: 0;
+                                    font-size: 2.5rem;
+                                          letter-spacing: 2px;
+                    }
+                        nav {
+                                  margin-top: 10px;
+                        }
+                            nav a {
+                                      text-decoration: none;
+                                            color: white;
+                                                  margin: 0 15px;
+                                                        font-weight: bold;
+                                                              transition: color 0.3s;
+                            }
+                                nav a:hover {
+                                          color: #ffd700;
+                                }
+                                    .content {
+                                              padding: 40px 20px;
+                                    }
+                                        .content h2 {
+                                                  font-size: 2rem;
+                                                        margin-bottom: 15px;
+                                        }
+                                            .content p {
+                                                      font-size: 1.1rem;
+                                                            max-width: 600px;
+                                                                  margin: 0 auto 20px;
+                                            }
+                                                footer {
+                                                          margin-top: 40px;
+                                                                padding: 15px;
+                                                                      background: #1a1a1a;
+                                                                            font-size: 0.9rem;
+                                                }
+                                                  </style>
+                                                  </head>
+                                                  <body>
+                                                    <header>
+                                                        <h1>Xplosivoctopus Hub</h1>
+                                                            <nav>
+                                                                  <a href="#">Home</a>
+                                                                        <a href="#">About</a>
+                                                                              <a href="#">Projects</a>
+                                                                                    <a href="#">Contact</a>
+                                                                                        </nav>
+                                                                                          </header>
+
+                                                                                            <div class="content">
+                                                                                                <h2>Welcome to Xplosivoctopus Hub</h2>
+                                                                                                    <p>
+                                                                                                          This is the official hub for creative projects, cool experiments, and 
+                                                                                                                everything tech. Stay tuned for updates!
+                                                                                                                    </p>
+                                                                                                                      </div>
+
+                                                                                                                        <footer>
+                                                                                                                            &copy; 2025 Xplosivoctopus Hub | All rights reserved.
+                                                                                                                              </footer>
+                                                                                                                              </body>
+                                                                                                                         </html>
+                                                }
+                                            }
+                                        }
+                                    }
+                                
+                            }
+                        }
+                    }
+                }
+            }
